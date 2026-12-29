@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="116" viewBox="0 0 290 116" role="img" aria-label="LINKEDIN">
+  <defs>
+    <linearGradient id="n1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030918"/><stop offset="0.5" stop-color="#0A1E3C"/><stop offset="1" stop-color="#061426"/>
+    </linearGradient>
+    <linearGradient id="n1line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="0.65" stop-color="#38BDF8"/><stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+    <linearGradient id="n1face" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16325C"/><stop offset="1" stop-color="#0A1B33"/>
+    </linearGradient>
+    <linearGradient id="n1top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="n1glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.5"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="n1grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#93C5FD" stroke-opacity="0.06"/>
+    </pattern>
+    <filter id="n1shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <clipPath id="n1clip"><rect width="290" height="116" rx="24"/></clipPath>
+  <g clip-path="url(#n1clip)" font-family="'Segoe UI', Inter, Arial, sans-serif">
+    <rect width="290" height="116" fill="url(#n1bg)"/>
+    <rect width="290" height="116" fill="url(#n1grid)"/>
+    <ellipse cx="110" cy="10" rx="460" ry="260" fill="url(#n1glow)">
+      <animate attributeName="cx" values="30;200;30" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <g><path d="M-131 58 L-755 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M-85 58 L-605 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M-39 58 L-455 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M7 58 L-305 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M53 58 L-155 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M99 58 L-5 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M145 58 L145 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M191 58 L295 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M237 58 L445 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M283 58 L595 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M329 58 L745 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M375 58 L895 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M421 58 L1045 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M467 58 L1195 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M513 58 L1345 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M559 58 L1495 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M605 58 L1645 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M651 58 L1795 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M697 58 L1945 116" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M0 58 H290" stroke="#38BDF8" stroke-opacity="0.14"/><path d="M0 74 H290" stroke="#38BDF8" stroke-opacity="0.11"/><path d="M0 92 H290" stroke="#38BDF8" stroke-opacity="0.08"/></g>
+    <g filter="url(#n1shadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5.0s" begin="0.55s" repeatCount="indefinite"/>
+      <polygon points="272,30 286,16 286,82 272,96" fill="#071426"/>
+      <polygon points="28,20 42,6 286,6 272,20" fill="#FACC15" fill-opacity="0.35"/>
+      <rect x="18" y="20" width="254" height="76" rx="16" fill="url(#n1face)" stroke="#FACC15" stroke-opacity="0.45"/>
+      <text x="145" y="58" font-size="16" letter-spacing="2.2" fill="#F1F5F9" font-weight="720" text-anchor="middle">LINKEDIN</text><rect x="105" y="70" width="80" height="3" rx="1.5" fill="#FACC15"><animate attributeName="width" values="44;96;44" x="123;97;123" dur="4.6s" begin="0.5s" repeatCount="indefinite"/></rect>
+    </g>
+    <g>
+      <rect x="-300" y="0" width="170" height="116" fill="#38BDF8" fill-opacity="0.05" transform="skewX(-18)">
+        <animateTransform attributeName="transform" type="translate" values="-60 0;710 0;-60 0" keyTimes="0;0.55;1" dur="11s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+      <g fill="#93C5FD">
+        <circle cx="120" cy="76" r="2.5"><animate attributeName="cy" values="76;32;76" dur="7s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.15;0.9;0.15" dur="7s" repeatCount="indefinite"/></circle>
+        <circle cx="150" cy="70" r="2.5" fill="#FACC15"><animate attributeName="cy" values="70;112;70" dur="6.4s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.2;1;0.2" dur="6.4s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+    <rect x="0.75" y="0.75" width="288.5" height="114.5" rx="24" fill="none" stroke="#3B82F6" stroke-opacity="0.3"/>
+  </g>
+</svg>

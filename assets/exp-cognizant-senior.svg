@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-label="COGNIZANT TECHNOLOGY SOLUTIONS · COIMBATORE — Senior Process Executive – Data, JAN 2023 – MAY 2026. Built and owned a centralized MIS tracker integrating production and quality data from 4+ operational projects, used for daily, weekly and monthly management reports. Built Power BI dashboards for KPI monitoring and performance analysis; leadership reporting visibility rose 30% and issue resolution time dropped by 15 days. Tracked data quality and operational KPIs, flagged deviations, ran root cause analysis and followed actions to close-out with internal teams and vendors; automated manual reporting steps to cut turnaround time. Coordinated full audit cycles, keeping data accurate and records secure under global EPMO governance standards. Trained and mentored 20 team members on data collection, reporting standards and data quality.">
+  <defs>
+    <linearGradient id="e1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030918"/><stop offset="0.5" stop-color="#0A1E3C"/><stop offset="1" stop-color="#061426"/>
+    </linearGradient>
+    <linearGradient id="e1line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="0.65" stop-color="#38BDF8"/><stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+    <linearGradient id="e1face" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16325C"/><stop offset="1" stop-color="#0A1B33"/>
+    </linearGradient>
+    <linearGradient id="e1top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="e1glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.5"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="e1grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#93C5FD" stroke-opacity="0.06"/>
+    </pattern>
+    <filter id="e1shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <clipPath id="e1clip"><rect width="1200" height="580" rx="24"/></clipPath>
+  <g clip-path="url(#e1clip)" font-family="'Segoe UI', Inter, Arial, sans-serif">
+    <rect width="1200" height="580" fill="url(#e1bg)"/>
+    <rect width="1200" height="580" fill="url(#e1grid)"/>
+    <ellipse cx="1020" cy="10" rx="460" ry="260" fill="url(#e1glow)">
+      <animate attributeName="cx" values="940;1110;940" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <g><path d="M324 522 L-300 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M370 522 L-150 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M416 522 L0 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M462 522 L150 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M508 522 L300 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M554 522 L450 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M600 522 L600 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M646 522 L750 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M692 522 L900 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M738 522 L1050 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M784 522 L1200 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M830 522 L1350 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M876 522 L1500 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M922 522 L1650 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M968 522 L1800 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1014 522 L1950 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1060 522 L2100 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1106 522 L2250 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1152 522 L2400 580" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M0 522 H1200" stroke="#38BDF8" stroke-opacity="0.14"/><path d="M0 538 H1200" stroke="#38BDF8" stroke-opacity="0.11"/><path d="M0 556 H1200" stroke="#38BDF8" stroke-opacity="0.08"/></g>
+    <g filter="url(#e1shadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6.4s" begin="0.7s" repeatCount="indefinite"/>
+      <polygon points="1158,36 1172,22 1172,540 1158,554" fill="#071426"/>
+      <polygon points="44,26 58,12 1172,12 1158,26" fill="#38BDF8" fill-opacity="0.35"/>
+      <rect x="34" y="26" width="1124" height="528" rx="16" fill="url(#e1face)" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="64" y="74" font-size="15" letter-spacing="3.4" fill="#93C5FD" font-weight="650">COGNIZANT TECHNOLOGY SOLUTIONS · COIMBATORE</text><text x="62" y="116" font-size="31" fill="#F8FAFC" font-weight="750">Senior Process Executive – Data</text><rect x="64" y="132" width="230" height="34" rx="17" fill="#0A1B33" stroke="#38BDF8" stroke-opacity="0.75"/><text x="86" y="154" font-size="13.5" letter-spacing="2" fill="#38BDF8" font-weight="700">JAN 2023 – MAY 2026</text><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5.6s" begin="0.8s" repeatCount="indefinite"/>
+      <polygon points="1065.9,77.0 1092,92 1092,122 1065.9,107.0" fill="#1D4ED8" fill-opacity="0.9"/>
+      <polygon points="1092,92 1118.1,77.0 1118.1,107.0 1092,122" fill="#0B2140" fill-opacity="0.95"/>
+      <polygon points="1092,62 1118.1,77.0 1092,92 1065.9,77.0" fill="#38BDF8" fill-opacity="0.9"/>
+      <polygon points="1092,62 1118.1,77.0 1092,92 1065.9,77.0" fill="none" stroke="#FACC15" stroke-opacity="0.55"/>
+    </g><rect x="64" y="182" width="1072" height="1.5" fill="#1E3A5F"/><g><rect x="96" y="185" width="9" height="9" rx="2" fill="#FACC15" transform="rotate(45 100.5 189.5)"><animate attributeName="fill-opacity" values="0.35;1;0.35" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></rect><text x="124" y="196" font-size="18" fill="#D7E3F2">Built and owned a centralized MIS tracker integrating production and quality data from 4+</text><text x="124" y="223" font-size="18" fill="#D7E3F2">operational projects, used for daily, weekly and monthly management reports.</text></g><g><rect x="96" y="255" width="9" height="9" rx="2" fill="#FACC15" transform="rotate(45 100.5 259.5)"><animate attributeName="fill-opacity" values="0.35;1;0.35" dur="3.6s" begin="0.5s" repeatCount="indefinite"/></rect><text x="124" y="266" font-size="18" fill="#D7E3F2">Built Power BI dashboards for KPI monitoring and performance analysis; leadership reporting</text><text x="124" y="293" font-size="18" fill="#D7E3F2">visibility rose 30% and issue resolution time dropped by 15 days.</text></g><g><rect x="96" y="325" width="9" height="9" rx="2" fill="#FACC15" transform="rotate(45 100.5 329.5)"><animate attributeName="fill-opacity" values="0.35;1;0.35" dur="3.6s" begin="1.0s" repeatCount="indefinite"/></rect><text x="124" y="336" font-size="18" fill="#D7E3F2">Tracked data quality and operational KPIs, flagged deviations, ran root cause analysis and</text><text x="124" y="363" font-size="18" fill="#D7E3F2">followed actions to close-out with internal teams and vendors; automated manual reporting steps</text><text x="124" y="390" font-size="18" fill="#D7E3F2">to cut turnaround time.</text></g><g><rect x="96" y="422" width="9" height="9" rx="2" fill="#FACC15" transform="rotate(45 100.5 426.5)"><animate attributeName="fill-opacity" values="0.35;1;0.35" dur="3.6s" begin="1.5s" repeatCount="indefinite"/></rect><text x="124" y="433" font-size="18" fill="#D7E3F2">Coordinated full audit cycles, keeping data accurate and records secure under global EPMO</text><text x="124" y="460" font-size="18" fill="#D7E3F2">governance standards.</text></g><g><rect x="96" y="492" width="9" height="9" rx="2" fill="#FACC15" transform="rotate(45 100.5 496.5)"><animate attributeName="fill-opacity" values="0.35;1;0.35" dur="3.6s" begin="2.0s" repeatCount="indefinite"/></rect><text x="124" y="503" font-size="18" fill="#D7E3F2">Trained and mentored 20 team members on data collection, reporting standards and data quality.</text></g>
+    </g>
+    <g>
+      <rect x="-300" y="0" width="170" height="580" fill="#38BDF8" fill-opacity="0.05" transform="skewX(-18)">
+        <animateTransform attributeName="transform" type="translate" values="-60 0;1620 0;-60 0" keyTimes="0;0.55;1" dur="11s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+      <g fill="#93C5FD">
+        <circle cx="120" cy="540" r="2.5"><animate attributeName="cy" values="540;496;540" dur="7s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.15;0.9;0.15" dur="7s" repeatCount="indefinite"/></circle>
+        <circle cx="1060" cy="70" r="2.5" fill="#FACC15"><animate attributeName="cy" values="70;112;70" dur="6.4s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.2;1;0.2" dur="6.4s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="578.5" rx="24" fill="none" stroke="#3B82F6" stroke-opacity="0.3"/>
+  </g>
+</svg>
