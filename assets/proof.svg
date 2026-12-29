@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Five plus years in data, four plus projects in one MIS tracker, thirty percent better leadership visibility, fifteen days faster issue resolution">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="0.55" stop-color="#0B2140"/>
+      <stop offset="1" stop-color="#071426"/>
+    </linearGradient>
+    <linearGradient id="pline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="0.7" stop-color="#38BDF8"/><stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+    <clipPath id="pframe"><rect width="1200" height="190" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#pframe)" font-family="'Segoe UI', Inter, Arial, sans-serif">
+    <rect width="1200" height="190" fill="url(#pbg)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#pline)"/>
+    <text x="600" y="42" text-anchor="middle" font-size="12" letter-spacing="5" fill="#93C5FD" font-weight="600">PROOF, ON THE RECORD</text>
+    <g stroke="#334155" stroke-opacity="0.8"><path d="M300 66V152M600 66V152M900 66V152"/></g>
+    <g text-anchor="middle">
+      <text x="150" y="108" font-size="42" fill="#F8FAFC" font-weight="750">5<tspan fill="#FACC15">+</tspan></text>
+      <text x="150" y="140" font-size="13" letter-spacing="1.6" fill="#94A3B8">YEARS IN DATA &amp; MIS</text>
+      <text x="450" y="108" font-size="42" fill="#F8FAFC" font-weight="750">4<tspan fill="#FACC15">+</tspan></text>
+      <text x="450" y="140" font-size="13" letter-spacing="1.6" fill="#94A3B8">PROJECTS, ONE MIS TRACKER</text>
+      <text x="750" y="108" font-size="42" fill="#F8FAFC" font-weight="750">30<tspan fill="#FACC15">%</tspan></text>
+      <text x="750" y="140" font-size="13" letter-spacing="1.6" fill="#94A3B8">BETTER LEADERSHIP VISIBILITY</text>
+      <text x="1050" y="108" font-size="42" fill="#F8FAFC" font-weight="750">15</text>
+      <text x="1050" y="140" font-size="13" letter-spacing="1.6" fill="#94A3B8">DAYS FASTER RESOLUTION</text>
+    </g>
+    <g>
+      <rect x="-180" y="0" width="130" height="190" fill="#38BDF8" fill-opacity="0.06" transform="skewX(-16)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;1500 0;0 0" keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+      <g fill="#FACC15">
+        <circle cx="150" cy="158" r="3"><animate attributeName="fill-opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
+        <circle cx="450" cy="158" r="3"><animate attributeName="fill-opacity" values="0.2;1;0.2" dur="3s" begin="0.6s" repeatCount="indefinite"/></circle>
+        <circle cx="750" cy="158" r="3"><animate attributeName="fill-opacity" values="1;0.2;1" dur="3s" begin="1.2s" repeatCount="indefinite"/></circle>
+        <circle cx="1050" cy="158" r="3"><animate attributeName="fill-opacity" values="0.2;1;0.2" dur="3s" begin="1.8s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+    <circle cx="600" cy="168" r="3" fill="#FACC15"><animate attributeName="fill-opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <rect x="0.75" y="0.75" width="1198.5" height="188.5" rx="20" fill="none" stroke="#3B82F6" stroke-opacity="0.25"/>
+  </g>
+</svg>

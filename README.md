@@ -1,24 +1,70 @@
-# Hi, I'm Riyasudeen R
-
-**MIS & Data Analyst · Doha, Qatar**
-Excel · Power BI · SQL · ERP
+<p align="center">
+  <img src="assets/hero.svg" alt="Riyasudeen R — MIS &amp; Data Analyst, Doha, Qatar" width="100%">
+</p>
 
 I turn operational data into reports leaders can act on. Over five years in data, MIS reporting and operations, I built a centralized MIS tracker covering 4+ projects and Power BI dashboards for daily, weekly and monthly management reporting — improving leadership reporting visibility by 30% and reducing issue resolution time by 15 days.
 
+<p align="center">
+  <img src="assets/proof.svg" alt="5+ years in data and MIS · 4+ projects in one MIS tracker · 30% better leadership visibility · 15 days faster issue resolution" width="100%">
+</p>
+
+## Selected work
+
+| Work | What it shows | Link |
+|---|---|---|
+| **Portfolio** | MIS &amp; Data Analyst portfolio with project case studies, built with React, TypeScript and Vite | [Live site](https://riyasudeen-r-portfolio.netlify.app/) · [Repository](https://github.com/Riyasudeen-27/portfolio) |
+| **MIS Data Projects** | SQL, Excel and Power BI case studies and technique notes — synthetic sample data only, never employer or client data | [Repository](https://github.com/Riyasudeen-27/mis-data-projects) |
+| **Centralized MIS tracker** | One tracker across 4+ projects, with deviation flagging and root-cause tracking | [Case study notes](https://github.com/Riyasudeen-27/mis-data-projects) |
+| **Built Power BI dashboards** | Daily, weekly and monthly KPI reporting design — SLA %, backlog ageing and data-quality flags | [Case study notes](https://github.com/Riyasudeen-27/mis-data-projects) |
+
 ## What I do
-- **MIS reporting & KPI tracking** — daily/weekly/monthly operational reporting, deviation flagging, root-cause analysis
-- **Dashboards** — Power BI (DAX, Power Query) and advanced Excel (PivotTables, XLOOKUP, COUNTIFS/SUMIFS)
-- **Data quality** — cleaning, deduplication, reconciliation across systems
-- **ERP & procurement data** — LPOs, supplier quotations and invoices kept aligned across ERP and accounting records
+
+| Reporting | Business intelligence | Data quality | Systems |
+|---|---|---|---|
+| MIS reporting | Power BI · DAX | Cleaning &amp; deduplication | ERP &amp; LPO data |
+| KPI tracking | Power Query | Reconciliation | Supplier quotations |
+| Deviation flagging | Advanced Excel | Duplicate detection | Invoice alignment |
+| Root-cause analysis | PivotTables · XLOOKUP | COUNTIFS / SUMIFS | SQL |
 
 ## Experience
-- **Marmi Engineering, Doha** — Data Entry Clerk – LPO & ERP Specialist (Aug 2026–Present)
-- **Cognizant** — Senior Process Executive – Data (Jan 2023–May 2026); trained and mentored 20 team members
-- **Cognizant** — Process Executive – Data (Jun 2021–Dec 2022)
+
+<p align="center">
+  <img src="assets/experience.svg" alt="Experience timeline — Cognizant 2021–2026, Marmi Engineering Doha 2026–present" width="100%">
+</p>
+
+### Marmi Engineering Co. W.L.L., Doha — Data Entry Clerk – LPO &amp; ERP Specialist
+*Aug 2026–Present*
+
+- Enter and verify purchase orders, supplier pricing, requisitions, quotations and invoices in the ERP system and an Excel tracker, catching gaps before they delay procurement.
+- Check pricing and quotation terms line by line before issuing Local Purchase Orders, with zero discrepancies.
+- Keep vendor, catalog and procurement data matched across ERP and accounting records, protecting data integrity for both teams.
+- Coordinate with procurement and accounting stakeholders to resolve data queries across construction and fit-out projects.
+- Maintain confidential, audit-ready digital records, invoices and receipts.
+
+### Cognizant Technology Solutions, Coimbatore — Senior Process Executive – Data
+*Jan 2023–May 2026*
+
+- Built and owned a centralized MIS tracker integrating production and quality data from 4+ operational projects, used for daily, weekly and monthly management reports.
+- Built Power BI dashboards for KPI monitoring and performance analysis; leadership reporting visibility rose 30% and issue resolution time dropped by 15 days.
+- Tracked data quality and operational KPIs, flagged deviations, ran root cause analysis and followed actions to close-out with internal teams and vendors; automated manual reporting steps to cut turnaround time.
+- Coordinated full audit cycles, keeping data accurate and records secure under global EPMO governance standards.
+- Trained and mentored 20 team members on data collection, reporting standards and data quality.
+
+### Cognizant Technology Solutions, Coimbatore — Process Executive – Data
+*Jul 2021–Dec 2022*
+
+- Processed high-volume transactions at 100% record accuracy, following SOPs and QC checklists.
+- Coordinated cross-department correspondence to meet turnaround-time (TAT) deadlines; escalated non-standard cases to supervisors, protecting quality and compliance.
+- Managed documentation and scheduling workflows for a high-volume back-office team.
 
 ## This GitHub
-Real, small, daily work: SQL problems, Excel/Power BI technique notes and sanitised MIS case studies. All sample data here is synthetic — never employer or client data.
+
+Real, small, regular work: SQL problems, Excel and Power BI technique notes, and sanitised MIS case studies. The contribution graph below is GitHub's own record of that activity — no invented streaks, stats or heatmaps. All sample data here is synthetic.
 
 ## Connect
-- LinkedIn: https://www.linkedin.com/in/riyasudeen27/
-- Portfolio: https://riyasudeen-r-portfolio.netlify.app/
+
+[Portfolio](https://riyasudeen-r-portfolio.netlify.app/)&nbsp;&nbsp;·&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/riyasudeen27/)&nbsp;&nbsp;·&nbsp;&nbsp;[MIS Data Projects](https://github.com/Riyasudeen-27/mis-data-projects)
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Let's build reports worth acting on — Riyasudeen R, Doha, Qatar" width="100%">
+</p>

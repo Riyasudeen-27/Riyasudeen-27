@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Let's build reports worth acting on">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040A17"/><stop offset="1" stop-color="#0A1B33"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="0.75" stop-color="#38BDF8"/><stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+    <clipPath id="fframe"><rect width="1200" height="150" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#fframe)" font-family="'Segoe UI', Inter, Arial, sans-serif">
+    <rect width="1200" height="150" fill="url(#fbg)"/>
+    <path d="M0 118 C220 92, 360 132, 600 104 S980 70, 1200 96" fill="none" stroke="url(#fline)" stroke-width="2.5" stroke-opacity="0.75" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" values="0;-140" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <text x="600" y="62" text-anchor="middle" font-size="27" fill="#F8FAFC" font-weight="700">Let’s build reports worth acting on.</text>
+    <text x="600" y="94" text-anchor="middle" font-size="12" letter-spacing="4" fill="#94A3B8">RIYASUDEEN R · DOHA, QATAR</text>
+    <circle r="4" fill="#FACC15">
+      <animateMotion dur="7s" repeatCount="indefinite" path="M0 118 C220 92, 360 132, 600 104 S980 70, 1200 96"/>
+    </circle>
+    <circle r="3" fill="#38BDF8">
+      <animateMotion dur="7s" begin="2.3s" repeatCount="indefinite" path="M0 118 C220 92, 360 132, 600 104 S980 70, 1200 96"/>
+    </circle>
+    <rect x="0.75" y="0.75" width="1198.5" height="148.5" rx="20" fill="none" stroke="#3B82F6" stroke-opacity="0.25"/>
+  </g>
+</svg>
