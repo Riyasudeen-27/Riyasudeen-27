@@ -72,5 +72,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/footer-v3.svg" alt="Accurate, traceable, useful for a decision" width="100%">
+  <img src="assets/footer-v4.svg" alt="Accurate, traceable, useful for a decision" width="100%">
 </p>
