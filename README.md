@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Riyasudeen R — MIS &amp; Data Analyst, Doha, Qatar" width="100%">
+  <img src="assets/hero-v3.svg" alt="Riyasudeen R — MIS &amp; Data Analyst, Doha, Qatar" width="100%">
 </p>
 
 I turn operational data into reports leaders can act on. Over five years in data, MIS reporting and operations, I built a centralized MIS tracker covering 4+ projects and Power BI dashboards for daily, weekly and monthly management reporting — improving leadership reporting visibility by 30% and reducing issue resolution time by 15 days.
 
 <p align="center">
-  <img src="assets/proof.svg" alt="5+ years in data and MIS · 4+ projects in one MIS tracker · 30% better leadership visibility · 15 days faster issue resolution" width="100%">
+  <img src="assets/proof-v3.svg" alt="5+ years in data and MIS · 4+ projects in one MIS tracker · 30% better leadership visibility · 15 days faster issue resolution" width="100%">
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@ I turn operational data into reports leaders can act on. Over five years in data
 | Root-cause analysis | PivotTables · XLOOKUP | COUNTIFS / SUMIFS | SQL |
 
 <p align="center">
-  <img src="assets/experience.svg" alt="Experience timeline — Cognizant 2021–2026, Marmi Engineering Doha 2026–present" width="100%">
+  <img src="assets/experience-v3.svg" alt="Experience timeline — Cognizant 2021–2026, Marmi Engineering Doha 2026–present" width="100%">
 </p>
 
 ### Marmi Engineering Co. W.L.L., Doha — Data Entry Clerk – LPO &amp; ERP Specialist
@@ -80,5 +80,5 @@ Real, small, regular work: SQL problems, Excel and Power BI technique notes, and
 [Portfolio](https://riyasudeen-r-portfolio.netlify.app/)&nbsp;&nbsp;·&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/riyasudeen27/)&nbsp;&nbsp;·&nbsp;&nbsp;[MIS Data Projects](https://github.com/Riyasudeen-27/mis-data-projects)
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Accurate, traceable, useful for a decision" width="100%">
+  <img src="assets/footer-v3.svg" alt="Accurate, traceable, useful for a decision" width="100%">
 </p>
