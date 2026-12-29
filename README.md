@@ -8,7 +8,9 @@ I turn operational data into reports leaders can act on. Over five years in data
   <img src="assets/proof.svg" alt="5+ years in data and MIS · 4+ projects in one MIS tracker · 30% better leadership visibility · 15 days faster issue resolution" width="100%">
 </p>
 
-## Selected work
+<p align="center">
+  <img src="assets/work.svg" alt="Selected work — portfolio, MIS data projects, dashboards and tracker" width="100%">
+</p>
 
 | Work | What it shows | Link |
 |---|---|---|
@@ -17,7 +19,9 @@ I turn operational data into reports leaders can act on. Over five years in data
 | **Centralized MIS tracker** | One tracker across 4+ projects, with deviation flagging and root-cause tracking | [Case study notes](https://github.com/Riyasudeen-27/mis-data-projects) |
 | **Built Power BI dashboards** | Daily, weekly and monthly KPI reporting design — SLA %, backlog ageing and data-quality flags | [Case study notes](https://github.com/Riyasudeen-27/mis-data-projects) |
 
-## What I do
+<p align="center">
+  <img src="assets/skills.svg" alt="Tools — reporting, BI and dashboards, data quality, systems" width="100%">
+</p>
 
 | Reporting | Business intelligence | Data quality | Systems |
 |---|---|---|---|
@@ -25,8 +29,6 @@ I turn operational data into reports leaders can act on. Over five years in data
 | KPI tracking | Power Query | Reconciliation | Supplier quotations |
 | Deviation flagging | Advanced Excel | Duplicate detection | Invoice alignment |
 | Root-cause analysis | PivotTables · XLOOKUP | COUNTIFS / SUMIFS | SQL |
-
-## Experience
 
 <p align="center">
   <img src="assets/experience.svg" alt="Experience timeline — Cognizant 2021–2026, Marmi Engineering Doha 2026–present" width="100%">
@@ -57,14 +59,26 @@ I turn operational data into reports leaders can act on. Over five years in data
 - Coordinated cross-department correspondence to meet turnaround-time (TAT) deadlines; escalated non-standard cases to supervisors, protecting quality and compliance.
 - Managed documentation and scheduling workflows for a high-volume back-office team.
 
-## This GitHub
+<p align="center">
+  <img src="assets/credentials.svg" alt="Education and training — BSc Computer Technology, NoviTech data analytics internship, Project Genius Generative AI" width="100%">
+</p>
+
+- **BSc in Computer Technology** — Kongunadu Arts and Science College, Jun 2017–Apr 2020 · GPA 7.9/10.0
+- **Data Analytics Internship** — NoviTech R&D Pvt Ltd, Coimbatore, Aug–Sep 2024: data cleaning, visualization and dashboards in Power BI and Tableau; SQL Server, Python and Machine Learning including Deep Learning
+- **Project Genius – Generative AI** — Cognizant, Mar 2024
+
+<p align="center">
+  <img src="assets/building.svg" alt="Building in public — one commit at a time" width="100%">
+</p>
 
 Real, small, regular work: SQL problems, Excel and Power BI technique notes, and sanitised MIS case studies. The contribution graph below is GitHub's own record of that activity — no invented streaks, stats or heatmaps. All sample data here is synthetic.
 
-## Connect
+<p align="center">
+  <img src="assets/connect.svg" alt="Let's build reports worth acting on — Riyasudeen R, Doha, Qatar" width="100%">
+</p>
 
 [Portfolio](https://riyasudeen-r-portfolio.netlify.app/)&nbsp;&nbsp;·&nbsp;&nbsp;[LinkedIn](https://www.linkedin.com/in/riyasudeen27/)&nbsp;&nbsp;·&nbsp;&nbsp;[MIS Data Projects](https://github.com/Riyasudeen-27/mis-data-projects)
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Let's build reports worth acting on — Riyasudeen R, Doha, Qatar" width="100%">
+  <img src="assets/footer.svg" alt="Accurate, traceable, useful for a decision" width="100%">
 </p>
