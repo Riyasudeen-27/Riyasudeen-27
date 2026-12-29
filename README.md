@@ -14,6 +14,7 @@ I turn operational data into reports leaders can act on. Over five years in data
 ## Experience
 - **Marmi Engineering, Doha** — Data Entry Clerk – LPO & ERP Specialist (Aug 2026–Present)
 - **Cognizant** — Senior Process Executive – Data (Jan 2023–May 2026); trained and mentored 20 team members
+- **Cognizant** — Process Executive – Data (Jun 2021–Dec 2022)
 
 ## This GitHub
 Real, small, daily work: SQL problems, Excel/Power BI technique notes and sanitised MIS case studies. All sample data here is synthetic — never employer or client data.
