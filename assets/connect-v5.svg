@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="282" viewBox="0 0 1200 282" role="img" aria-label="Connect: portfolio, LinkedIn, MIS data projects">
+  <defs>
+    <linearGradient id="nbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030918"/><stop offset="0.5" stop-color="#0A1E3C"/><stop offset="1" stop-color="#061426"/>
+    </linearGradient>
+    <linearGradient id="nline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="0.65" stop-color="#38BDF8"/><stop offset="1" stop-color="#FACC15"/>
+    </linearGradient>
+    <linearGradient id="nface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16325C"/><stop offset="1" stop-color="#0A1B33"/>
+    </linearGradient>
+    <linearGradient id="ntop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="nglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.5"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ngrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#93C5FD" stroke-opacity="0.06"/>
+    </pattern>
+    <filter id="nshadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <clipPath id="nclip"><rect width="1200" height="282" rx="24"/></clipPath>
+  <g clip-path="url(#nclip)" font-family="'Segoe UI', Inter, Arial, sans-serif">
+    <rect width="1200" height="282" fill="url(#nbg)"/>
+    <rect width="1200" height="282" fill="url(#ngrid)"/>
+    <ellipse cx="1020" cy="10" rx="460" ry="260" fill="url(#nglow)">
+      <animate attributeName="cx" values="940;1110;940" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <g><path d="M324 224 L-300 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M370 224 L-150 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M416 224 L0 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M462 224 L150 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M508 224 L300 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M554 224 L450 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M600 224 L600 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M646 224 L750 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M692 224 L900 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M738 224 L1050 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M784 224 L1200 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M830 224 L1350 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M876 224 L1500 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M922 224 L1650 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M968 224 L1800 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1014 224 L1950 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1060 224 L2100 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1106 224 L2250 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M1152 224 L2400 282" stroke="#38BDF8" stroke-opacity="0.10"/><path d="M0 224 H1200" stroke="#38BDF8" stroke-opacity="0.14"/><path d="M0 240 H1200" stroke="#38BDF8" stroke-opacity="0.11"/><path d="M0 258 H1200" stroke="#38BDF8" stroke-opacity="0.08"/></g>
+    
+  <text x="600" y="78" text-anchor="middle" font-size="36" fill="#F8FAFC" font-weight="750" font-family="Georgia, 'Times New Roman', serif">Let’s build reports worth acting on.</text>
+  <text x="600" y="116" text-anchor="middle" font-size="14" letter-spacing="4" fill="#93C5FD">RIYASUDEEN R · DOHA, QATAR</text>
+  <g filter="url(#nshadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5.0s" begin="0.0s" repeatCount="indefinite"/>
+      <polygon points="444,160 458,146 458,208 444,222" fill="#071426"/>
+      <polygon points="206,150 220,136 458,136 444,150" fill="#38BDF8" fill-opacity="0.35"/>
+      <rect x="196" y="150" width="248" height="72" rx="16" fill="url(#nface)" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="320" y="196" text-anchor="middle" font-size="15" letter-spacing="2" fill="#F8FAFC" font-weight="700">PORTFOLIO</text>
+    </g><g filter="url(#nshadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5.5s" begin="0.45s" repeatCount="indefinite"/>
+      <polygon points="730,160 744,146 744,208 730,222" fill="#071426"/>
+      <polygon points="492,150 506,136 744,136 730,150" fill="#FACC15" fill-opacity="0.35"/>
+      <rect x="482" y="150" width="248" height="72" rx="16" fill="url(#nface)" stroke="#FACC15" stroke-opacity="0.45"/>
+      <text x="606" y="196" text-anchor="middle" font-size="15" letter-spacing="2" fill="#F8FAFC" font-weight="700">LINKEDIN</text>
+    </g><g filter="url(#nshadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="6.0s" begin="0.9s" repeatCount="indefinite"/>
+      <polygon points="1016,160 1030,146 1030,208 1016,222" fill="#071426"/>
+      <polygon points="778,150 792,136 1030,136 1016,150" fill="#38BDF8" fill-opacity="0.35"/>
+      <rect x="768" y="150" width="248" height="72" rx="16" fill="url(#nface)" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="892" y="196" text-anchor="middle" font-size="15" letter-spacing="2" fill="#F8FAFC" font-weight="700">MIS DATA PROJECTS</text>
+    </g>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5.6s" begin="0.3s" repeatCount="indefinite"/>
+      <polygon points="97.4,107.0 120,120 120,146 97.4,133.0" fill="#1D4ED8" fill-opacity="0.9"/>
+      <polygon points="120,120 142.6,107.0 142.6,133.0 120,146" fill="#0B2140" fill-opacity="0.95"/>
+      <polygon points="120,94 142.6,107.0 120,120 97.4,107.0" fill="#38BDF8" fill-opacity="0.9"/>
+      <polygon points="120,94 142.6,107.0 120,120 97.4,107.0" fill="none" stroke="#FACC15" stroke-opacity="0.55"/>
+    </g>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5.6s" begin="1.0s" repeatCount="indefinite"/>
+      <polygon points="1063.4,107.0 1086,120 1086,146 1063.4,133.0" fill="#B45309" fill-opacity="0.9"/>
+      <polygon points="1086,120 1108.6,107.0 1108.6,133.0 1086,146" fill="#451A03" fill-opacity="0.95"/>
+      <polygon points="1086,94 1108.6,107.0 1086,120 1063.4,107.0" fill="#FACC15" fill-opacity="0.9"/>
+      <polygon points="1086,94 1108.6,107.0 1086,120 1063.4,107.0" fill="none" stroke="#FACC15" stroke-opacity="0.55"/>
+    </g>
+
+    <g>
+      <rect x="-300" y="0" width="170" height="282" fill="#38BDF8" fill-opacity="0.05" transform="skewX(-18)">
+        <animateTransform attributeName="transform" type="translate" values="-60 0;1620 0;-60 0" keyTimes="0;0.55;1" dur="11s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+      <g fill="#93C5FD">
+        <circle cx="120" cy="242" r="2.5"><animate attributeName="cy" values="242;198;242" dur="7s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.15;0.9;0.15" dur="7s" repeatCount="indefinite"/></circle>
+        <circle cx="1060" cy="70" r="2.5" fill="#FACC15"><animate attributeName="cy" values="70;112;70" dur="6.4s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.2;1;0.2" dur="6.4s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="280.5" rx="24" fill="none" stroke="#3B82F6" stroke-opacity="0.3"/>
+  </g>
+</svg>
